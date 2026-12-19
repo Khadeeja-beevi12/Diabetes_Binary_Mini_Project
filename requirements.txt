@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+joblib
+streamlit>=1.50
+jupyter
+ipykernel
+imbalanced-learn
