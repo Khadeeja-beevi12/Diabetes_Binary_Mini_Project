@@ -3,7 +3,7 @@
 A machine-learning mini project that predicts diabetes status (0 = no diabetes, 1 = diabetes) from
 health indicators and lifestyle factors, with a Streamlit web app for interactive predictions.
 
-> **Educational prototype only.** Not validated for clinical use and not a diagnostic tool.
+
 
 ## Dataset
 CDC Diabetes Health Indicators (BRFSS 2015), binary version (`Diabetes_binary`), from the UCI repository.
